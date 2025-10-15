@@ -1,0 +1,17 @@
+body{
+    background: #2996df;
+}
+section{
+    background:chartreuse;
+    border-radius: 2rem;
+    padding: 2%;
+}
+#perAcademic{
+    background:brown
+}
+#perLab{
+    background: rgb(12, 28, 116);
+}
+.Encabezado{
+   background: bisque;
+}
